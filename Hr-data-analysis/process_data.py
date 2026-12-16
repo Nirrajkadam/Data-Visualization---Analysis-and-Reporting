@@ -11,8 +11,8 @@ plt.rcParams['font.sans-serif'] = ['Arial', 'Liberation Sans', 'DejaVu Sans', 's
 
 def process_hr_data():
     # Define paths
-    input_file = r"C:\Users\kadam\Downloads\25.xlsx"
     base_dir = os.path.dirname(os.path.abspath(__file__))
+    input_file = os.getenv("HR_INPUT_XLSX", os.path.join(base_dir, "HR_Data_Visualization.xlsx"))
     output_xlsx = os.path.join(base_dir, "HR_Data_Visualization.xlsx")
     output_json = os.path.join(base_dir, "hr_data.json")
     output_js = os.path.join(base_dir, "data.js")
